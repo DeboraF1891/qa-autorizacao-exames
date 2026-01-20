@@ -1,26 +1,35 @@
-# Project Empty Template
+Projeto QA - Autorização de Exames
 
-Este é um repositório de exemplo para você começar a desenvolver a questão, leia com atenção os requisitos do enunciado da questão na plataforma e seguia as boas práticas sobre como utilizar este repositório.
+Projeto de QA com foco na análise, teste manuais e validações SQL e documentação de bugs utilizando o contexto de operadoras de saúde.
 
+Tecnologias utilizadas:
+1 - Linguagem SQL;
+2 - Banco de dados PostgreSQL;
+3 - Testes funcionais e de regressão;
+4 - Documentação: README.md;
+5 - Ferramenta: Git e GitHub.
 
-## Readme do Repositório
+Instruções de instalaçoes:
+1 - Git instalado;
+2 - Banco de dados PostgreSQL;
+3 - Editor de codigo VS Code instalado.
 
-- Deve conter o título do projeto
-- Uma descrição sobre o projeto em frase
-- Deve conter uma lista com linguagem, framework e/ou tecnologias usadas
-- Como instalar e usar o projeto (instruções)
-- Não esqueça o [.gitignore](https://www.toptal.com/developers/gitignore)
-- Se está usando github pessoal, referencie que é um challenge by coodesh:  
+Como usar o projeto
 
->  This is a challenge by [Coodesh](https://coodesh.com/)
+Casos de Teste
+Consultar os cenários de teste de autorização de exames
+Validar regras como:
+ - Beneficiário ativo/inativo
+ - Exame coberto/não coberto
+ - Datas válidas e inválidas
 
-## Finalização e Instruções para a Apresentação
+Validações SQL
+- Executar as queries SQL para:
+ - Conferir beneficiários ativos;
+ - Verificar cobertura de exames;
+ - Validar autorizações criadas.
 
-1. Adicione o link do repositório com a sua solução na questão na plataforma
-2. Verifique se o Readme está bom e faça o commit final em seu repositório;
-3. Envie e aguarde as instruções para seguir. Caso o teste tenha apresentação de vídeo, dentro da tela de entrega será possível gravar após adicionar o link do repositório. Sucesso e boa sorte. =)
-
-
-## Suporte
-
-Para tirar dúvidas sobre o processo envie uma mensagem diretamente a um especialista no chat da plataforma. 
+ Bug Report
+ - Utilizar o modelo de bug report documentado no projeto
+ - Exemplo incluído:
+    - Erro intermitente ao salvar autorização após atualização do módulo.
